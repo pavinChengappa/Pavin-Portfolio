@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pavin Chengappa B A – Software Developer & Engineering Graduate. Explore my portfolio showcasing projects, skills, and experience in Java, and web development.">
+    <meta name="keywords" content="Pavin Chengappa, Software Developer, Java Developer, Portfolio, Engineering Graduate, Web Developer">
+    <meta name="author" content="Pavin Chengappa B A">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Pavin Chengappa B A | Software Developer Portfolio">
+    <meta property="og:description" content="Software Developer & Engineering Graduate passionate about building impactful software solutions.">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#0a0f1c">
+
+    <title>Pavin Chengappa B A | Software Developer Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons (lightweight) -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ============ LOADER ============ -->
+    <div id="loader" class="loader" aria-hidden="true">
+        <div class="loader-content">
+            <div class="loader-ring"></div>
+            <span class="loader-text">Loading Portfolio...</span>
+        </div>
+    </div>
+
+    <!-- ============ NAVIGATION ============ -->
+    <nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" aria-label="Home">
+                <span class="logo-bracket">&lt;</span>Pavin<span class="logo-dot">.</span>dev<span class="logo-bracket">/&gt;</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks" role="menubar">
+                <li role="none"><a href="#hero" class="nav-link active" role="menuitem">Home</a></li>
+                <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
+                <li role="none"><a href="#skills" class="nav-link" role="menuitem">Skills</a></li>
+                <li role="none"><a href="#education" class="nav-link" role="menuitem">Education</a></li>
+                <li role="none"><a href="#experience" class="nav-link" role="menuitem">Experience</a></li>
+                <li role="none"><a href="#projects" class="nav-link" role="menuitem">Projects</a></li>
+                <li role="none"><a href="#certifications" class="nav-link" role="menuitem">Certifications</a></li>
+                <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark/light theme" title="Toggle theme">
+                    <i data-lucide="moon" class="theme-icon-dark"></i>
+                    <i data-lucide="sun" class="theme-icon-light"></i>
+                </button>
+                <button id="hamburger" class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============ HERO SECTION ============ -->
+    <section id="hero" class="hero">
+        <div class="hero-bg-animation">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+                <div class="shape shape-5"></div>
+                <div class="shape shape-6"></div>
+            </div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <p class="hero-greeting fade-in">Hello, I'm</p>
+                    <h1 class="hero-name fade-in" style="--delay: 0.1s">Pavin Chengappa B A</h1>
+                    <div class="hero-title-wrapper fade-in" style="--delay: 0.2s">
+                        <span class="hero-title-static">I'm a </span>
+                        <span class="hero-title-typed" id="typedText"></span>
+                        <span class="typed-cursor">|</span>
+                    </div>
+                    <p class="hero-description fade-in" style="--delay: 0.3s">
+                        A passionate Engineering graduate dedicated to crafting clean, efficient, and scalable software solutions. 
+                        I bring ideas to life through code, turning complex challenges into elegant applications.
+                    </p>
+                    <div class="hero-cta fade-in" style="--delay: 0.4s">
+                        <a href="#contact" class="btn btn-primary">
+                            <i data-lucide="send" class="btn-icon"></i>
+                            Get In Touch
+                        </a>
+                        <a href="#resume" class="btn btn-outline">
+                            <i data-lucide="download" class="btn-icon"></i>
+                            Download Resume
+                        </a>
+                    </div>
+                    <div class="hero-social fade-in" style="--delay: 0.5s">
+                        <a href="https://github.com/pavinChengappa" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                            <img src="github.png" alt="GitHub" class="custom-social-icon">
+                        </a>
+                        <a href="https://www.linkedin.com/in/pavin-chengappa-24ab392a2/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                            <img src="linkedin.png" alt="LinkedIn" class="custom-social-icon">
+                        </a>
+                        <a href="https://www.instagram.com/_pavinnn_?igsh=MXgwcHU5eTU2cXBpdg==" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+                            <img src="instagram.png" alt="Instagram" class="custom-social-icon">
+                        </a>
+                        <a href="mailto:pavinbittira15@gmail.com" class="social-link" aria-label="Email">
+                            <i data-lucide="mail"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper fade-in" style="--delay: 0.3s">
+                    <div class="hero-image-glow"></div>
+                    <div class="hero-image-container">
+                        <!-- Profile Photo -->
+                        <img src="./profile.jpeg" alt="Pavin Chengappa B A - Profile Photo" class="hero-image" style="object-fit: cover;">
+                    </div>
+                    <div class="hero-image-orbit">
+                        <div class="orbit-dot orbit-dot-1"></div>
+                        <div class="orbit-dot orbit-dot-2"></div>
+                        <div class="orbit-dot orbit-dot-3"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator fade-in" style="--delay: 0.6s">
+                <a href="#about" aria-label="Scroll to About section">
+                    <div class="mouse">
+                        <div class="mouse-wheel"></div>
+                    </div>
+                    <span>Scroll Down</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ ABOUT SECTION ============ -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">&lt;about&gt;</span>
+                <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                <p class="section-subtitle">Get to know me better</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-image-col slide-in-left">
+                    <div class="about-image-wrapper">
+                        <svg class="about-image" viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Developer illustration">
+                            <defs>
+                                <linearGradient id="devBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#6c63ff;stop-opacity:0.15" />
+                                    <stop offset="100%" style="stop-color:#00d4ff;stop-opacity:0.15" />
+                                </linearGradient>
+                                <linearGradient id="devAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#6c63ff" />
+                                    <stop offset="100%" style="stop-color:#00d4ff" />
+                                </linearGradient>
+                            </defs>
+                            <rect x="10" y="10" width="380" height="480" rx="20" fill="url(#devBg)" stroke="url(#devAccent)" stroke-width="2"/>
+                            <!-- Code editor illustration -->
+                            <rect x="50" y="60" width="300" height="200" rx="10" fill="rgba(10,15,28,0.8)" stroke="url(#devAccent)" stroke-width="1"/>
+                            <circle cx="75" cy="80" r="6" fill="#ff5f57"/>
+                            <circle cx="95" cy="80" r="6" fill="#febc2e"/>
+                            <circle cx="115" cy="80" r="6" fill="#28c840"/>
+                            <rect x="70" y="105" width="120" height="8" rx="4" fill="#6c63ff" opacity="0.8"/>
+                            <rect x="90" y="125" width="180" height="8" rx="4" fill="#00d4ff" opacity="0.6"/>
+                            <rect x="90" y="145" width="140" height="8" rx="4" fill="#a78bfa" opacity="0.5"/>
+                            <rect x="70" y="165" width="200" height="8" rx="4" fill="#6c63ff" opacity="0.4"/>
+                            <rect x="90" y="185" width="160" height="8" rx="4" fill="#00d4ff" opacity="0.6"/>
+                            <rect x="70" y="205" width="100" height="8" rx="4" fill="#a78bfa" opacity="0.5"/>
+                            <rect x="90" y="225" width="130" height="8" rx="4" fill="#6c63ff" opacity="0.3"/>
+                            <!-- Bottom decorative elements -->
+                            <rect x="50" y="290" width="140" height="80" rx="10" fill="url(#devBg)" stroke="url(#devAccent)" stroke-width="1"/>
+                            <text x="120" y="335" text-anchor="middle" fill="url(#devAccent)" font-size="14" font-family="monospace">&lt;Code/&gt;</text>
+                            <rect x="210" y="290" width="140" height="80" rx="10" fill="url(#devBg)" stroke="url(#devAccent)" stroke-width="1"/>
+                            <text x="280" y="335" text-anchor="middle" fill="url(#devAccent)" font-size="14" font-family="monospace">Java</text>
+                            <rect x="130" y="390" width="140" height="80" rx="10" fill="url(#devBg)" stroke="url(#devAccent)" stroke-width="1"/>
+                            <text x="200" y="435" text-anchor="middle" fill="url(#devAccent)" font-size="14" font-family="monospace">&lt;Web/&gt;</text>
+                        </svg>
+                        <div class="about-image-float about-float-1">
+                            <i data-lucide="code-2"></i>
+                        </div>
+                        <div class="about-image-float about-float-2">
+                            <i data-lucide="terminal"></i>
+                        </div>
+                        <div class="about-image-float about-float-3">
+                            <i data-lucide="database"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text-col slide-in-right">
+                    <h3 class="about-heading">A Passionate <span class="gradient-text">Software Developer</span></h3>
+                    <p class="about-description">
+                        I'm a recent Engineering graduate with a strong foundation in computer science and a deep passion 
+                        for software development. My journey in tech began with curiosity about how software shapes our world, 
+                        and it has evolved into a committed pursuit of building impactful, user-centric applications.
+                    </p>
+                    <p class="about-description">
+                        I specialize in <strong>Java</strong> development, with hands-on experience 
+                        in web technologies, databases, and modern frameworks like <strong>Spring Boot</strong>. I believe in writing 
+                        clean, maintainable code and continuously expanding my technical horizons.
+                    </p>
+                    <p class="about-description">
+                        My goal is to join a forward-thinking team where I can contribute to meaningful projects, 
+                        grow as a developer, and leverage technology to solve real-world problems.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="5">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="10">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Technologies</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="3">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Certifications</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SKILLS SECTION ============ -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">&lt;skills&gt;</span>
+                <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+                <p class="section-subtitle">Technologies & tools I work with</p>
+            </div>
+            <div class="skills-grid">
+                <!-- Programming Languages -->
+                <div class="skill-card fade-in" style="--delay: 0.1s">
+                    <div class="skill-icon-wrapper" style="--skill-color: #f89820">
+                        <svg viewBox="0 0 48 48" class="skill-icon"><text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-size="20" fill="currentColor" font-family="monospace" font-weight="bold">Java</text></svg>
+                    </div>
+                    <h3 class="skill-name">Java</h3>
+                    <div class="skill-bar"><div class="skill-fill" data-level="80"></div></div>
+                </div>
+
+                <div class="skill-card fade-in" style="--delay: 0.15s">
+                    <div class="skill-icon-wrapper" style="--skill-color: #e44d26">
+                        <svg viewBox="0 0 48 48" class="skill-icon"><text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-size="14" fill="currentColor" font-family="monospace" font-weight="bold">HTML</text></svg>
+                    </div>
+                    <h3 class="skill-name">HTML</h3>
+                    <div class="skill-bar"><div class="skill-fill" data-level="90"></div></div>
+                </div>
+
+                <div class="skill-card fade-in" style="--delay: 0.2s">
+                    <div class="skill-icon-wrapper" style="--skill-color: #264de4">
+                        <svg viewBox="0 0 48 48" class="skill-icon"><text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-size="16" fill="currentColor" font-family="monospace" font-weight="bold">CSS</text></svg>
+                    </div>
+                    <h3 class="skill-name">CSS</h3>
+                    <div class="skill-bar"><div class="skill-fill" data-level="85"></div></div>
+                </div>
+
+                <div class="skill-card fade-in" style="--delay: 0.25s">
+                    <div class="skill-icon-wrapper" style="--skill-color: #f7df1e">
+                        <svg viewBox="0 0 48 48" class="skill-icon"><text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-size="18" fill="currentColor" font-family="monospace" font-weight="bold">JS</text></svg>
+                    </div>
+                    <h3 class="skill-name">JavaScript</h3>
+                    <div class="skill-bar"><div class="skill-fill" data-level="75"></div></div>
+                </div>
+
+                <div class="skill-card fade-in" style="--delay: 0.3s">
+                    <div class="skill-icon-wrapper" style="--skill-color: #00758f">
+                        <svg viewBox="0 0 48 48" class="skill-icon"><text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-size="16" fill="currentColor" font-family="monospace" font-weight="bold">SQL</text></svg>
+                    </div>
+                    <h3 class="skill-name">SQL</h3>
+                    <div class="skill-bar"><div class="skill-fill" data-level="80"></div></div>
+                </div>
+
+                <!-- Frameworks & Tools -->
+                <div class="skill-card fade-in" style="--delay: 0.35s">
+                    <div class="skill-icon-wrapper" style="--skill-color: #6db33f">
+                        <svg viewBox="0 0 48 48" class="skill-icon"><text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-size="10" fill="currentColor" font-family="monospace" font-weight="bold">Spring</text></svg>
+                    </div>
+                    <h3 class="skill-name">Spring Boot</h3>
+                    <div class="skill-bar"><div class="skill-fill" data-level="70"></div></div>
+                </div>
+
+                <div class="skill-card fade-in" style="--delay: 0.4s">
+                    <div class="skill-icon-wrapper" style="--skill-color: #59666c">
+                        <svg viewBox="0 0 48 48" class="skill-icon"><text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-size="10" fill="currentColor" font-family="monospace" font-weight="bold">Hib</text></svg>
+                    </div>
+                    <h3 class="skill-name">Hibernate</h3>
+                    <div class="skill-bar"><div class="skill-fill" data-level="65"></div></div>
+                </div>
+
+                <div class="skill-card fade-in" style="--delay: 0.45s">
+                    <div class="skill-icon-wrapper" style="--skill-color: #f05032">
+                        <svg viewBox="0 0 48 48" class="skill-icon"><text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-size="18" fill="currentColor" font-family="monospace" font-weight="bold">Git</text></svg>
+                    </div>
+                    <h3 class="skill-name">Git & GitHub</h3>
+                    <div class="skill-bar"><div class="skill-fill" data-level="80"></div></div>
+                </div>
+
+                <!-- Concepts -->
+                <div class="skill-card fade-in" style="--delay: 0.5s">
+                    <div class="skill-icon-wrapper" style="--skill-color: #a78bfa">
+                        <svg viewBox="0 0 48 48" class="skill-icon"><text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-size="14" fill="currentColor" font-family="monospace" font-weight="bold">OOP</text></svg>
+                    </div>
+                    <h3 class="skill-name">OOP</h3>
+                    <div class="skill-bar"><div class="skill-fill" data-level="85"></div></div>
+                </div>
+
+                <div class="skill-card fade-in" style="--delay: 0.55s">
+                    <div class="skill-icon-wrapper" style="--skill-color: #00d4ff">
+                        <svg viewBox="0 0 48 48" class="skill-icon"><text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-size="14" fill="currentColor" font-family="monospace" font-weight="bold">DSA</text></svg>
+                    </div>
+                    <h3 class="skill-name">Data Structures</h3>
+                    <div class="skill-bar"><div class="skill-fill" data-level="75"></div></div>
+                </div>
+
+                <div class="skill-card fade-in" style="--delay: 0.6s">
+                    <div class="skill-icon-wrapper" style="--skill-color: #6c63ff">
+                        <svg viewBox="0 0 48 48" class="skill-icon"><text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-size="9" fill="currentColor" font-family="monospace" font-weight="bold">Solve</text></svg>
+                    </div>
+                    <h3 class="skill-name">Problem Solving</h3>
+                    <div class="skill-bar"><div class="skill-fill" data-level="80"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ EDUCATION SECTION ============ -->
+    <section id="education" class="section education">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">&lt;education&gt;</span>
+                <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+                <p class="section-subtitle">Academic journey & achievements</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-line"></div>
+
+                <div class="timeline-item timeline-left fade-in" style="--delay: 0.1s">
+                    <div class="timeline-dot">
+                        <i data-lucide="graduation-cap"></i>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-date">
+                            <i data-lucide="calendar"></i>
+                            2022 – 2026
+                        </div>
+                        <h3 class="timeline-title">Bachelor of Engineering</h3>
+                        <h4 class="timeline-subtitle">Computer Science & Business System</h4>
+                        <p class="timeline-institution">
+                            <i data-lucide="map-pin"></i>
+                            Srinivas Institute Of Technology, Mangalore
+                        </p>
+                        <p class="timeline-description">
+                            Completing Bachelor's degree with focus on Computer Science fundamentals, 
+                            business systems, software engineering principles, and modern development practices.
+                        </p>
+                        <div class="timeline-highlights">
+                            <span class="highlight-tag"><i data-lucide="award"></i> CGPA: 8.03</span>
+                            <span class="highlight-tag"><i data-lucide="users"></i> Technical Club Member</span>
+                            <span class="highlight-tag"><i data-lucide="code"></i> Project Lead</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item timeline-right fade-in" style="--delay: 0.2s">
+                    <div class="timeline-dot">
+                        <i data-lucide="school"></i>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-date">
+                            <i data-lucide="calendar"></i>
+                            2020 – 2022
+                        </div>
+                        <h3 class="timeline-title">Pre-University (12th Grade)</h3>
+                        <h4 class="timeline-subtitle">Science Stream – PCMC</h4>
+                        <p class="timeline-institution">
+                            <i data-lucide="map-pin"></i>
+                            Manasarowar Pushkarini Vidhyashrama, Mysore
+                        </p>
+                        <p class="timeline-description">
+                            Completed pre-university education with a focus on Physics, Chemistry, 
+                            Mathematics, and Computer Science, building a strong analytical foundation.
+                        </p>
+                        <div class="timeline-highlights">
+                            <span class="highlight-tag"><i data-lucide="trophy"></i> 80.1%</span>
+                            <span class="highlight-tag"><i data-lucide="brain"></i> PCMC Stream</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item timeline-left fade-in" style="--delay: 0.3s">
+                    <div class="timeline-dot">
+                        <i data-lucide="school"></i>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-date">
+                            <i data-lucide="calendar"></i>
+                            2018 – 2020
+                        </div>
+                        <h3 class="timeline-title">SSLC (10th Grade)</h3>
+                        <h4 class="timeline-subtitle">Secondary Education</h4>
+                        <p class="timeline-institution">
+                            <i data-lucide="map-pin"></i>
+                            St Joseph's Convent, Madikeri
+                        </p>
+                        <p class="timeline-description">
+                            Completed secondary education with strong academic performance, 
+                            laying the groundwork for higher studies in science and engineering.
+                        </p>
+                        <div class="timeline-highlights">
+                            <span class="highlight-tag"><i data-lucide="trophy"></i> 84.8%</span>
+                            <span class="highlight-tag"><i data-lucide="award"></i> Strong Academics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ EXPERIENCE SECTION ============ -->
+    <section id="experience" class="section experience">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">&lt;experience&gt;</span>
+                <h2 class="section-title">Internship & <span class="gradient-text">Experience</span></h2>
+                <p class="section-subtitle">Professional growth & contributions</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-line"></div>
+
+                <div class="timeline-item timeline-left fade-in" style="--delay: 0.1s">
+                    <div class="timeline-dot">
+                        <i data-lucide="briefcase"></i>
+                    </div>
+                    <div class="timeline-card experience-card">
+                        <div class="timeline-date">
+                            <i data-lucide="calendar"></i>
+                            Feb 2026 – May 2026
+                        </div>
+                        <h3 class="timeline-title">MERN Stack Intern</h3>
+                        <h4 class="timeline-subtitle">SuprMentr Technologies Pvt. Ltd.</h4>
+                        <p class="timeline-institution">
+                            <i data-lucide="building-2"></i>
+                            Remote / India
+                        </p>
+                        <p class="timeline-description">
+                            Completed a 15-week internship in Full Stack Web Development (MERN).
+                        </p>
+                        <ul class="experience-responsibilities">
+                            <li>Developed a Full Stack Blog Platform using MongoDB, Express.js, React.js, and Node.js</li>
+                            <li>Implemented CRUD operations, user authentication, and responsive UI design</li>
+                        </ul>
+                        <div class="experience-tech">
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Express.js</span>
+                            <span class="tech-tag">React.js</span>
+                            <span class="tech-tag">Node.js</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item timeline-right fade-in" style="--delay: 0.2s">
+                    <div class="timeline-dot">
+                        <i data-lucide="laptop"></i>
+                    </div>
+                    <div class="timeline-card experience-card">
+                        <div class="timeline-date">
+                            <i data-lucide="calendar"></i>
+                            June 2024 – Aug 2024
+                        </div>
+                        <h3 class="timeline-title">Full Stack Development Intern</h3>
+                        <h4 class="timeline-subtitle">Thaniya Technologies</h4>
+                        <p class="timeline-institution">
+                            <i data-lucide="building-2"></i>
+                            Mangalore, Karnataka
+                        </p>
+                        <p class="timeline-description">
+                            Developed and maintained web application features using the MERN stack.
+                        </p>
+                        <ul class="experience-responsibilities">
+                            <li>Focused on UI enhancements, API integration, and fixing bugs to improve performance</li>
+                            <li>Collaborated with the team using Git & GitHub, contributing to code reviews and testing</li>
+                            <li>Implemented new functionalities in an agile development environment</li>
+                        </ul>
+                        <div class="experience-tech">
+                            <span class="tech-tag">MERN Stack</span>
+                            <span class="tech-tag">Git</span>
+                            <span class="tech-tag">GitHub</span>
+                            <span class="tech-tag">Agile</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PROJECTS SECTION ============ -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">&lt;projects&gt;</span>
+                <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                <p class="section-subtitle">Some of my recent work</p>
+            </div>
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <div class="project-card fade-in" style="--delay: 0.1s">
+                    <div class="project-image">
+                        <svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="E-Commerce Platform project screenshot">
+                            <defs>
+                                <linearGradient id="proj1Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#1a1a2e" />
+                                    <stop offset="100%" style="stop-color:#16213e" />
+                                </linearGradient>
+                                <linearGradient id="proj1Accent" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#6c63ff" />
+                                    <stop offset="100%" style="stop-color:#00d4ff" />
+                                </linearGradient>
+                            </defs>
+                            <rect width="600" height="340" fill="url(#proj1Bg)" rx="12"/>
+                            <!-- Browser frame -->
+                            <rect x="40" y="30" width="520" height="280" rx="8" fill="rgba(0,0,0,0.3)" stroke="url(#proj1Accent)" stroke-width="1"/>
+                            <circle cx="65" cy="50" r="5" fill="#ff5f57"/>
+                            <circle cx="82" cy="50" r="5" fill="#febc2e"/>
+                            <circle cx="99" cy="50" r="5" fill="#28c840"/>
+                            <!-- Header bar -->
+                            <rect x="50" y="65" width="500" height="40" rx="4" fill="rgba(108,99,255,0.2)"/>
+                            <rect x="65" y="78" width="80" height="14" rx="3" fill="#6c63ff" opacity="0.8"/>
+                            <rect x="380" y="78" width="50" height="14" rx="3" fill="#00d4ff" opacity="0.6"/>
+                            <rect x="440" y="78" width="50" height="14" rx="3" fill="#00d4ff" opacity="0.6"/>
+                            <!-- Product cards -->
+                            <rect x="60" y="120" width="150" height="170" rx="8" fill="rgba(108,99,255,0.15)" stroke="rgba(108,99,255,0.3)" stroke-width="1"/>
+                            <rect x="75" y="135" width="120" height="80" rx="4" fill="rgba(108,99,255,0.3)"/>
+                            <rect x="75" y="225" width="100" height="10" rx="3" fill="rgba(255,255,255,0.5)"/>
+                            <rect x="75" y="245" width="60" height="10" rx="3" fill="#6c63ff" opacity="0.8"/>
+                            <rect x="75" y="265" width="80" height="16" rx="4" fill="url(#proj1Accent)"/>
+                            <rect x="225" y="120" width="150" height="170" rx="8" fill="rgba(108,99,255,0.15)" stroke="rgba(108,99,255,0.3)" stroke-width="1"/>
+                            <rect x="240" y="135" width="120" height="80" rx="4" fill="rgba(0,212,255,0.3)"/>
+                            <rect x="240" y="225" width="100" height="10" rx="3" fill="rgba(255,255,255,0.5)"/>
+                            <rect x="240" y="245" width="60" height="10" rx="3" fill="#00d4ff" opacity="0.8"/>
+                            <rect x="240" y="265" width="80" height="16" rx="4" fill="url(#proj1Accent)"/>
+                            <rect x="390" y="120" width="150" height="170" rx="8" fill="rgba(108,99,255,0.15)" stroke="rgba(108,99,255,0.3)" stroke-width="1"/>
+                            <rect x="405" y="135" width="120" height="80" rx="4" fill="rgba(167,139,250,0.3)"/>
+                            <rect x="405" y="225" width="100" height="10" rx="3" fill="rgba(255,255,255,0.5)"/>
+                            <rect x="405" y="245" width="60" height="10" rx="3" fill="#a78bfa" opacity="0.8"/>
+                            <rect x="405" y="265" width="80" height="16" rx="4" fill="url(#proj1Accent)"/>
+                        </svg>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/pavinChengappa" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View source code">
+                                    <img src="github.png" alt="GitHub" class="custom-social-icon">
+                                </a>
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View live demo">
+                                    <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">E-Commerce Platform</h3>
+                        <p class="project-description">
+                            A full-stack e-commerce application with product catalog, shopping cart, 
+                            user authentication, and payment integration. Built with Spring Boot backend 
+                            and responsive frontend.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">HTML/CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card fade-in" style="--delay: 0.2s">
+                    <div class="project-image">
+                        <svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Task Manager App project screenshot">
+                            <defs>
+                                <linearGradient id="proj2Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#0d1117" />
+                                    <stop offset="100%" style="stop-color:#161b22" />
+                                </linearGradient>
+                            </defs>
+                            <rect width="600" height="340" fill="url(#proj2Bg)" rx="12"/>
+                            <rect x="40" y="30" width="520" height="280" rx="8" fill="rgba(0,0,0,0.3)" stroke="#00d4ff" stroke-width="1" stroke-opacity="0.5"/>
+                            <circle cx="65" cy="50" r="5" fill="#ff5f57"/>
+                            <circle cx="82" cy="50" r="5" fill="#febc2e"/>
+                            <circle cx="99" cy="50" r="5" fill="#28c840"/>
+                            <!-- Sidebar -->
+                            <rect x="50" y="65" width="120" height="235" rx="4" fill="rgba(0,212,255,0.1)"/>
+                            <rect x="65" y="85" width="90" height="10" rx="3" fill="#00d4ff" opacity="0.6"/>
+                            <rect x="65" y="110" width="80" height="8" rx="3" fill="rgba(255,255,255,0.3)"/>
+                            <rect x="65" y="130" width="70" height="8" rx="3" fill="rgba(255,255,255,0.2)"/>
+                            <rect x="65" y="150" width="85" height="8" rx="3" fill="rgba(255,255,255,0.2)"/>
+                            <!-- Kanban columns -->
+                            <rect x="185" y="70" width="120" height="225" rx="6" fill="rgba(108,99,255,0.1)"/>
+                            <rect x="195" y="82" width="60" height="12" rx="3" fill="#6c63ff" opacity="0.7"/>
+                            <rect x="195" y="105" width="100" height="50" rx="4" fill="rgba(108,99,255,0.2)" stroke="rgba(108,99,255,0.3)" stroke-width="1"/>
+                            <rect x="195" y="165" width="100" height="50" rx="4" fill="rgba(108,99,255,0.2)" stroke="rgba(108,99,255,0.3)" stroke-width="1"/>
+                            <rect x="195" y="225" width="100" height="50" rx="4" fill="rgba(108,99,255,0.2)" stroke="rgba(108,99,255,0.3)" stroke-width="1"/>
+                            <rect x="318" y="70" width="120" height="225" rx="6" fill="rgba(0,212,255,0.1)"/>
+                            <rect x="328" y="82" width="70" height="12" rx="3" fill="#00d4ff" opacity="0.7"/>
+                            <rect x="328" y="105" width="100" height="50" rx="4" fill="rgba(0,212,255,0.15)" stroke="rgba(0,212,255,0.3)" stroke-width="1"/>
+                            <rect x="328" y="165" width="100" height="50" rx="4" fill="rgba(0,212,255,0.15)" stroke="rgba(0,212,255,0.3)" stroke-width="1"/>
+                            <rect x="446" y="70" width="100" height="225" rx="6" fill="rgba(40,200,64,0.1)"/>
+                            <rect x="456" y="82" width="50" height="12" rx="3" fill="#28c840" opacity="0.7"/>
+                            <rect x="456" y="105" width="80" height="50" rx="4" fill="rgba(40,200,64,0.15)" stroke="rgba(40,200,64,0.3)" stroke-width="1"/>
+                        </svg>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/pavinChengappa" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View source code">
+                                    <img src="github.png" alt="GitHub" class="custom-social-icon">
+                                </a>
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View live demo">
+                                    <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Task Manager Application</h3>
+                        <p class="project-description">
+                            A productivity app with Kanban-style task management, user authentication, 
+                            CRUD operations, and real-time status tracking. Features drag-and-drop 
+                            functionality and responsive design.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Flask</span>
+                            <span class="tech-tag">SQLite</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">CSS</span>
+                        </div>
+                    </div>
+                </div>
+                
+
+                <!-- Project 3 -->
+                <div class="project-card fade-in" style="--delay: 0.3s">
+                    <div class="project-image">
+                        <svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Weather Dashboard project screenshot">
+                            <defs>
+                                <linearGradient id="proj3Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#0f0c29" />
+                                    <stop offset="50%" style="stop-color:#302b63" />
+                                    <stop offset="100%" style="stop-color:#24243e" />
+                                </linearGradient>
+                            </defs>
+                            <rect width="600" height="340" fill="url(#proj3Bg)" rx="12"/>
+                            <!-- Weather card -->
+                            <rect x="60" y="40" width="250" height="260" rx="16" fill="rgba(255,255,255,0.08)" stroke="rgba(167,139,250,0.3)" stroke-width="1"/>
+                            <circle cx="140" cy="110" r="40" fill="none" stroke="#f7df1e" stroke-width="3" opacity="0.8"/>
+                            <circle cx="140" cy="110" r="25" fill="#f7df1e" opacity="0.3"/>
+                            <text x="185" y="185" fill="white" font-size="42" font-family="sans-serif" font-weight="bold" opacity="0.9">24°C</text>
+                            <text x="90" y="220" fill="rgba(255,255,255,0.6)" font-size="14" font-family="sans-serif">Partly Cloudy</text>
+                            <rect x="80" y="240" width="60" height="40" rx="6" fill="rgba(108,99,255,0.2)"/>
+                            <rect x="150" y="240" width="60" height="40" rx="6" fill="rgba(108,99,255,0.2)"/>
+                            <rect x="220" y="240" width="60" height="40" rx="6" fill="rgba(108,99,255,0.2)"/>
+                            <!-- Side panel -->
+                            <rect x="340" y="40" width="220" height="260" rx="16" fill="rgba(255,255,255,0.05)" stroke="rgba(0,212,255,0.2)" stroke-width="1"/>
+                            <rect x="360" y="65" width="180" height="8" rx="3" fill="rgba(255,255,255,0.4)"/>
+                            <rect x="360" y="90" width="180" height="35" rx="6" fill="rgba(108,99,255,0.15)"/>
+                            <rect x="360" y="135" width="180" height="35" rx="6" fill="rgba(0,212,255,0.15)"/>
+                            <rect x="360" y="180" width="180" height="35" rx="6" fill="rgba(167,139,250,0.15)"/>
+                            <rect x="360" y="225" width="180" height="35" rx="6" fill="rgba(108,99,255,0.15)"/>
+                        </svg>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View source code">
+                                    <img src="github.png" alt="GitHub" class="custom-social-icon">
+                                </a>
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View live demo">
+                                    <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Weather Dashboard</h3>
+                        <p class="project-description">
+                            A real-time weather dashboard that fetches data from weather APIs. 
+                            Displays current conditions, 5-day forecast, and location search 
+                            with beautiful glassmorphism UI design.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">REST API</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">HTML/CSS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card fade-in" style="--delay: 0.4s">
+                    <div class="project-image">
+                        <svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Portfolio Website project screenshot">
+                            <defs>
+                                <linearGradient id="proj4Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#0a0f1c" />
+                                    <stop offset="100%" style="stop-color:#1a1a2e" />
+                                </linearGradient>
+                            </defs>
+                            <rect width="600" height="340" fill="url(#proj4Bg)" rx="12"/>
+                            <!-- Portfolio mockup -->
+                            <rect x="40" y="30" width="520" height="280" rx="8" fill="rgba(0,0,0,0.3)" stroke="#a78bfa" stroke-width="1" stroke-opacity="0.4"/>
+                            <circle cx="65" cy="50" r="5" fill="#ff5f57"/>
+                            <circle cx="82" cy="50" r="5" fill="#febc2e"/>
+                            <circle cx="99" cy="50" r="5" fill="#28c840"/>
+                            <!-- Nav -->
+                            <rect x="50" y="65" width="500" height="30" fill="rgba(167,139,250,0.1)"/>
+                            <!-- Hero area -->
+                            <rect x="50" y="100" width="250" height="15" rx="4" fill="rgba(255,255,255,0.5)"/>
+                            <rect x="50" y="125" width="350" height="25" rx="4" fill="url(#proj1Accent)" opacity="0.7"/>
+                            <rect x="50" y="160" width="300" height="8" rx="3" fill="rgba(255,255,255,0.3)"/>
+                            <rect x="50" y="175" width="280" height="8" rx="3" fill="rgba(255,255,255,0.2)"/>
+                            <rect x="50" y="200" width="100" height="30" rx="6" fill="#6c63ff" opacity="0.8"/>
+                            <rect x="165" y="200" width="100" height="30" rx="6" fill="transparent" stroke="#6c63ff" stroke-width="1.5"/>
+                            <!-- Image placeholder -->
+                            <circle cx="460" cy="170" r="70" fill="rgba(108,99,255,0.2)" stroke="url(#proj1Accent)" stroke-width="2"/>
+                            <!-- Cards row -->
+                            <rect x="60" y="250" width="150" height="50" rx="6" fill="rgba(108,99,255,0.15)" stroke="rgba(108,99,255,0.2)" stroke-width="1"/>
+                            <rect x="225" y="250" width="150" height="50" rx="6" fill="rgba(0,212,255,0.15)" stroke="rgba(0,212,255,0.2)" stroke-width="1"/>
+                            <rect x="390" y="250" width="150" height="50" rx="6" fill="rgba(167,139,250,0.15)" stroke="rgba(167,139,250,0.2)" stroke-width="1"/>
+                        </svg>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/pavinChengappa" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View source code">
+                                    <img src="github.png" alt="GitHub" class="custom-social-icon">
+                                </a>
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View live demo">
+                                    <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Portfolio Website</h3>
+                        <p class="project-description">
+                            A modern, responsive personal portfolio website featuring dark/light theme, 
+                            smooth animations, glassmorphism effects, and a professional design. 
+                            Built with vanilla HTML, CSS, and JavaScript.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Responsive</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 5 -->
+                <div class="project-card fade-in" style="--delay: 0.5s">
+                    <div class="project-image">
+                        <svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Robot Car project screenshot">
+                            <defs>
+                                <linearGradient id="proj5Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#232526" />
+                                    <stop offset="100%" style="stop-color:#414345" />
+                                </linearGradient>
+                            </defs>
+                            <rect width="600" height="340" fill="url(#proj5Bg)" rx="12"/>
+                            <!-- Robot car representation -->
+                            <rect x="200" y="150" width="200" height="100" rx="10" fill="rgba(255,255,255,0.1)" stroke="#00d4ff" stroke-width="2"/>
+                            <circle cx="230" cy="250" r="25" fill="#6c63ff"/>
+                            <circle cx="370" cy="250" r="25" fill="#6c63ff"/>
+                            <circle cx="300" cy="150" r="30" fill="none" stroke="#28c840" stroke-width="3" stroke-dasharray="10 5"/>
+                            <rect x="280" y="130" width="40" height="20" rx="4" fill="#ff5f57"/>
+                        </svg>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/pavinChengappa" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View source code">
+                                    <img src="github.png" alt="GitHub" class="custom-social-icon">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Multitasking Robot Car</h3>
+                        <p class="project-description">
+                            Designed and built an autonomous robot car for household tasks using sensors and microcontroller-based control. Integrated obstacle detection and movement automation to assist in daily home activities.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Microcontroller</span>
+                            <span class="tech-tag">Sensors</span>
+                            <span class="tech-tag">Automation</span>
+                            <span class="tech-tag">Hardware</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card fade-in" style="--delay: 0.6s">
+                    <div class="project-image">
+                        <svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pet Adoption App project screenshot">
+                            <defs>
+                                <linearGradient id="proj6Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#ff9966" />
+                                    <stop offset="100%" style="stop-color:#ff5e62" />
+                                </linearGradient>
+                            </defs>
+                            <rect width="600" height="340" fill="url(#proj6Bg)" rx="12"/>
+                            <rect x="60" y="40" width="480" height="260" rx="10" fill="rgba(0,0,0,0.5)" stroke="rgba(255,255,255,0.2)"/>
+                            <!-- App layout mock -->
+                            <rect x="80" y="60" width="120" height="150" rx="8" fill="rgba(255,255,255,0.2)"/>
+                            <rect x="220" y="60" width="120" height="150" rx="8" fill="rgba(255,255,255,0.2)"/>
+                            <rect x="360" y="60" width="120" height="150" rx="8" fill="rgba(255,255,255,0.2)"/>
+                            <rect x="80" y="230" width="400" height="40" rx="6" fill="rgba(255,255,255,0.3)"/>
+                        </svg>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/pavinChengappa" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View source code">
+                                    <img src="github.png" alt="GitHub" class="custom-social-icon">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Pet Adoption Web App</h3>
+                        <p class="project-description">
+                            Built a full-stack web application for pet adoption using Java (backend) and JavaScript, HTML, CSS. Designed responsive UI and implemented secure CRUD operations for user authentication and adoption requests.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">HTML/CSS</span>
+                            <span class="tech-tag">CRUD</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CERTIFICATIONS SECTION ============ -->
+    <section id="certifications" class="section certifications">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">&lt;certifications&gt;</span>
+                <h2 class="section-title">Certifications & <span class="gradient-text">Training</span></h2>
+                <p class="section-subtitle">Continuous learning & professional development</p>
+            </div>
+            <div class="certifications-grid">
+                <div class="cert-card fade-in" style="--delay: 0.1s">
+                    <div class="cert-icon">
+                        <i data-lucide="award"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h3 class="cert-title">Software Engineering Fundamentals</h3>
+                        <p class="cert-issuer">
+                            <i data-lucide="building-2"></i>
+                            Coursera / NPTEL
+                        </p>
+                        <p class="cert-date">
+                            <i data-lucide="calendar"></i>
+                            2023
+                        </p>
+                        <p class="cert-description">
+                            Comprehensive programming course covering data structures, OOP, 
+                            file handling, and libraries.
+                        </p>
+                    </div>
+                    <div class="cert-badge">
+                        <i data-lucide="check-circle"></i>
+                        <span>Verified</span>
+                    </div>
+                </div>
+
+                <div class="cert-card fade-in" style="--delay: 0.2s">
+                    <div class="cert-icon">
+                        <i data-lucide="award"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h3 class="cert-title">Java Full Stack Development</h3>
+                        <p class="cert-issuer">
+                            <i data-lucide="building-2"></i>
+                            Udemy / Online Platform
+                        </p>
+                        <p class="cert-date">
+                            <i data-lucide="calendar"></i>
+                            2023
+                        </p>
+                        <p class="cert-description">
+                            Full-stack Java development with Spring Boot, Hibernate, REST APIs, 
+                            and frontend technologies.
+                        </p>
+                    </div>
+                    <div class="cert-badge">
+                        <i data-lucide="check-circle"></i>
+                        <span>Verified</span>
+                    </div>
+                </div>
+
+                <div class="cert-card fade-in" style="--delay: 0.3s">
+                    <div class="cert-icon">
+                        <i data-lucide="award"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h3 class="cert-title">Web Development Fundamentals</h3>
+                        <p class="cert-issuer">
+                            <i data-lucide="building-2"></i>
+                            freeCodeCamp / Online
+                        </p>
+                        <p class="cert-date">
+                            <i data-lucide="calendar"></i>
+                            2022
+                        </p>
+                        <p class="cert-description">
+                            Responsive web design, HTML5, CSS3, JavaScript, and modern 
+                            web development practices.
+                        </p>
+                    </div>
+                    <div class="cert-badge">
+                        <i data-lucide="check-circle"></i>
+                        <span>Verified</span>
+                    </div>
+                </div>
+
+                <div class="cert-card fade-in" style="--delay: 0.4s">
+                    <div class="cert-icon">
+                        <i data-lucide="award"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h3 class="cert-title">SQL & Database Management</h3>
+                        <p class="cert-issuer">
+                            <i data-lucide="building-2"></i>
+                            HackerRank / Online
+                        </p>
+                        <p class="cert-date">
+                            <i data-lucide="calendar"></i>
+                            2023
+                        </p>
+                        <p class="cert-description">
+                            SQL fundamentals, advanced queries, database design, normalization, 
+                            and optimization techniques.
+                        </p>
+                    </div>
+                    <div class="cert-badge">
+                        <i data-lucide="check-circle"></i>
+                        <span>Verified</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ RESUME SECTION ============ -->
+    <section id="resume" class="section resume-section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">&lt;resume&gt;</span>
+                <h2 class="section-title">My <span class="gradient-text">Resume</span></h2>
+                <p class="section-subtitle">Download my resume to learn more</p>
+            </div>
+            <div class="resume-content fade-in" style="--delay: 0.1s">
+                <div class="resume-preview">
+                    <div class="resume-mockup">
+                        <div class="resume-page">
+                            <div class="resume-header-bar"></div>
+                            <div class="resume-lines">
+                                <div class="resume-line resume-line-title"></div>
+                                <div class="resume-line resume-line-subtitle"></div>
+                                <div class="resume-spacer"></div>
+                                <div class="resume-line"></div>
+                                <div class="resume-line"></div>
+                                <div class="resume-line resume-line-short"></div>
+                                <div class="resume-spacer"></div>
+                                <div class="resume-line resume-line-section"></div>
+                                <div class="resume-line"></div>
+                                <div class="resume-line"></div>
+                                <div class="resume-line"></div>
+                                <div class="resume-line resume-line-short"></div>
+                                <div class="resume-spacer"></div>
+                                <div class="resume-line resume-line-section"></div>
+                                <div class="resume-line"></div>
+                                <div class="resume-line"></div>
+                                <div class="resume-line resume-line-short"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="resume-info">
+                        <h3>Pavin Chengappa B A</h3>
+                        <p class="resume-tagline">Software Developer | Engineering Graduate</p>
+                        <p class="resume-desc">
+                            My resume covers my educational background, technical skills, internship experience, 
+                            project portfolio, and certifications. Available for download in PDF format.
+                        </p>
+                        <div class="resume-highlights">
+                            <div class="resume-highlight">
+                                <i data-lucide="check-circle"></i>
+                                <span>Engineering Graduate – CSE</span>
+                            </div>
+                            <div class="resume-highlight">
+                                <i data-lucide="check-circle"></i>
+                                <span>Java Development</span>
+                            </div>
+                            <div class="resume-highlight">
+                                <i data-lucide="check-circle"></i>
+                                <span>Spring Boot & Hibernate</span>
+                            </div>
+                            <div class="resume-highlight">
+                                <i data-lucide="check-circle"></i>
+                                <span>Full-Stack Web Development</span>
+                            </div>
+                        </div>
+                        <a href="./resume.pdf" target="_blank" class="btn btn-primary btn-lg" id="resumeDownloadBtn">
+                            <i data-lucide="download" class="btn-icon"></i>
+                            Download Resume (PDF)
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">&lt;contact&gt;</span>
+                <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+                <p class="section-subtitle">Have a question or want to work together?</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-form-wrapper slide-in-left">
+                    <form id="contactForm" class="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="contactName" class="form-label">Full Name</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="user" class="input-icon"></i>
+                                <input type="text" id="contactName" name="name" class="form-input" placeholder="Your Name" required autocomplete="name">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail" class="form-label">Email Address</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="mail" class="input-icon"></i>
+                                <input type="email" id="contactEmail" name="email" class="form-input" placeholder="your@email.com" required autocomplete="email">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactSubject" class="form-label">Subject</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="message-square" class="input-icon"></i>
+                                <input type="text" id="contactSubject" name="subject" class="form-input" placeholder="Subject of your message">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage" class="form-label">Message</label>
+                            <div class="input-wrapper textarea-wrapper">
+                                <i data-lucide="edit-3" class="input-icon"></i>
+                                <textarea id="contactMessage" name="message" class="form-input form-textarea" placeholder="Write your message here..." rows="5" required></textarea>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit" id="contactSubmitBtn">
+                            <i data-lucide="send" class="btn-icon"></i>
+                            <span>Send Message</span>
+                        </button>
+                    </form>
+                </div>
+                <div class="contact-info-wrapper slide-in-right">
+                    <div class="contact-info-card">
+                        <h3 class="contact-info-title">Let's Connect</h3>
+                        <p class="contact-info-desc">
+                            I'm always open to discussing new projects, creative ideas, 
+                            or opportunities to be part of your team.
+                        </p>
+                        <div class="contact-details">
+                            <div class="contact-detail-item">
+                                <div class="contact-detail-icon">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <div>
+                                    <h4>Email</h4>
+                                    <a href="mailto:pavinbittira15@gmail.com">pavinbittira15@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <div class="contact-detail-icon">
+                                    <i data-lucide="phone"></i>
+                                </div>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <a href="tel:+917349054569">+91 73490 54569</a>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <div class="contact-detail-icon">
+                                    <i data-lucide="map-pin"></i>
+                                </div>
+                                <div>
+                                    <h4>Location</h4>
+                                    <span>Karnataka, India</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact-social">
+                            <h4>Follow Me</h4>
+                            <div class="contact-social-links">
+                                <a href="https://github.com/pavinChengappa" target="_blank" rel="noopener noreferrer" class="contact-social-link" aria-label="GitHub">
+                                    <img src="github.png" alt="GitHub" class="custom-social-icon">
+                                </a>
+                                <a href="https://www.linkedin.com/in/pavin-chengappa-24ab392a2/" target="_blank" rel="noopener noreferrer" class="contact-social-link" aria-label="LinkedIn">
+                                    <img src="linkedin.png" alt="LinkedIn" class="custom-social-icon">
+                                </a>
+                                <a href="https://www.instagram.com/_pavinnn_?igsh=MXgwcHU5eTU2cXBpdg==" target="_blank" rel="noopener noreferrer" class="contact-social-link" aria-label="Instagram">
+                                    <img src="instagram.png" alt="Instagram" class="custom-social-icon">
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer id="footer" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#hero" class="footer-logo">
+                        <span class="logo-bracket">&lt;</span>Pavin<span class="logo-dot">.</span>dev<span class="logo-bracket">/&gt;</span>
+                    </a>
+                    <p class="footer-tagline">Building the future, one line of code at a time.</p>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Connect</h4>
+                    <div class="footer-social">
+                        <a href="https://github.com/pavinChengappa" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><img src="github.png" alt="GitHub" class="custom-social-icon"></a>
+                        <a href="https://www.linkedin.com/in/pavin-chengappa-24ab392a2/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="linkedin.png" alt="LinkedIn" class="custom-social-icon"></a>
+                        <a href="https://www.instagram.com/_pavinnn_?igsh=MXgwcHU5eTU2cXBpdg==" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="instagram.png" alt="Instagram" class="custom-social-icon"></a>
+                        <a href="mailto:pavinbittira15@gmail.com" aria-label="Email"><i data-lucide="mail"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Pavin Chengappa B A. All rights reserved.</p>
+                <p class="footer-credit">Designed & Built with <span class="heart">&hearts;</span> by Pavin</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============ BACK TO TOP ============ -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i data-lucide="chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
